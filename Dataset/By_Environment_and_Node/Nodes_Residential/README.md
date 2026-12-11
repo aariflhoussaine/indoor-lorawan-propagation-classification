@@ -9,27 +9,23 @@ paper). Read by
 Node1_LOS_2m.csv
 Node1_NLOS_4m.csv
 Node2_LOS_4m.csv
-Node2_NLOS_6m.csv
+Node2_NLOS_7.2m.csv
 Node3_LOS_5m.csv
 Node3_NLOS_3.6m.csv
 Node4_LOS_3.6m.csv
-Node4_NLOS_2m.csv
+Node4_NLOS_4m.csv
 Node5_NLOS_6m.csv
-Node6_NLOS_4m.csv
-Node7_NLOS_5.7m.csv
+Node6_NLOS_7.2m.csv
+Node7_NLOS_5.6m.csv
 Node8_NLOS_8.5m.csv
 Node9_NLOS_6.7m.csv
 ```
 
-**Note on filename distances vs. Table 2.** The distances encoded in the
-filenames above (e.g. `Node2_NLOS_6m.csv`) do not numerically match the
-distances published in Table 2 of the manuscript for four nodes (Node2,
-Node4, Node6, Node7). Table 2 reflects the final, confirmed measurements
-reported in the paper and has not been changed. The filenames are
-historical internal labels from the data collection process and should not
-be read as an updated or corrected distance — they are kept as originally
-assigned so the raw files remain traceable to their original export, but
-Table 2 remains the authoritative reference for node distances.
+**Distances in the filenames.** The distance in each filename is the
+gateway-node distance of Table 2 of the manuscript. Four NLOS files were
+renamed in v2.4 so that their names match Table 2 (previous names:
+`Node2_NLOS_6m`, `Node4_NLOS_2m`, `Node6_NLOS_4m`, `Node7_NLOS_5.7m`);
+their content is unchanged.
 
 Each file contains one row per packet received by the gateway (17 columns, no header
 names relied upon -- columns are read by position; column 9 is the transmission
@@ -46,9 +42,9 @@ at each position (from the `device_id` column):
 | File | Board |
 |---|---|
 | Node1_LOS_2m, Node1_NLOS_4m, Node3_NLOS_3.6m, Node5_NLOS_6m | `noeud1` |
-| Node2_LOS_4m, Node2_NLOS_6m, Node6_NLOS_4m | `noeud2` |
-| Node3_LOS_5m, Node7_NLOS_5.7m, Node8_NLOS_8.5m | `noeud3` |
-| Node4_LOS_3.6m, Node4_NLOS_2m, Node9_NLOS_6.7m | `noeud4` |
+| Node2_LOS_4m, Node2_NLOS_7.2m, Node6_NLOS_7.2m | `noeud2` |
+| Node3_LOS_5m, Node7_NLOS_5.6m, Node8_NLOS_8.5m | `noeud3` |
+| Node4_LOS_3.6m, Node4_NLOS_4m, Node9_NLOS_6.7m | `noeud4` |
 
 The labels `Node1` to `Node9` of
 [`../../By_Environment_and_Condition/Residential_LOS.csv`](../../By_Environment_and_Condition/Residential_LOS.csv)

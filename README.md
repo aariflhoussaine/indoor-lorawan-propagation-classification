@@ -1,6 +1,6 @@
 # Indoor LoRaWAN Multi-Environment Dataset and Analysis Code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25088384.svg)](https://doi.org/10.5281/zenodo.25088384)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23599850.svg)](https://doi.org/10.5281/zenodo.23599850)
 
 This repository accompanies the study:
 
@@ -12,10 +12,9 @@ It provides the complete raw dataset and the analysis code used for every figure
 and table in the paper. The measurement campaigns themselves cannot be
 reproduced exactly (see "Scope and Limitations" below).
 
-This version (v2.3) is permanently archived on Zenodo
-(DOI: [10.5281/zenodo.25088384](https://doi.org/10.5281/zenodo.25088384)).
-The DOI [10.5281/zenodo.23599850](https://doi.org/10.5281/zenodo.23599850)
-always resolves to the latest version.
+This version (v2.4) is permanently archived on Zenodo. The DOI
+[10.5281/zenodo.23599850](https://doi.org/10.5281/zenodo.23599850) always
+resolves to the latest version; the DOI of each version is listed on that page.
 
 ## Repository Structure
 
