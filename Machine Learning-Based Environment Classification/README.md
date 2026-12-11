@@ -7,7 +7,9 @@ packet data to every ML-related figure and table.
 ## What This Notebook Does
 
 The notebook is organized into numbered steps, each producing one or more
-figures/tables saved to `results_ML/` (created automatically on first run):
+figures/tables saved to `resultats_machine_learning/` (created automatically on first run).
+Only the files used in the paper are saved: figures `Fig14.pdf` to `Fig22.pdf` and the CSV
+tables listed below.
 
 | Step | Content | Paper reference |
 |---|---|---|
@@ -23,7 +25,7 @@ figures/tables saved to `results_ML/` (created automatically on first run):
 | 4 | Detailed evaluation of the best model on the 25 % hold-out test set: confusion matrix, per-class precision/recall/F1, one-vs-rest ROC curves and **precision-recall curves** | Figures 16–18, Table 12 |
 | 5 | Permutation feature importance | Figure 19, Table 14 |
 | 5b | Feature ablation study (drop-one-feature retraining) | Table 13 |
-| 5c | SHAP analysis (optional, complements permutation importance) | — |
+| 5c | SHAP analysis (optional, complements permutation importance; not saved) | — |
 | 6 | Average per-class feature profile (radar chart) | Figure 20 |
 | 7 | Example single-packet environment prediction | — |
 | 8 | Single-packet inference latency (best model, 20,000 repetitions) | Figure 21, Section 4.2.7 |
@@ -31,27 +33,30 @@ figures/tables saved to `results_ML/` (created automatically on first run):
 
 Figures are saved as `Fig14` ... `Fig22` with the **same numbers as in the
 paper** (Fig18 = precision-recall curves, Fig19 = permutation importance,
-Fig20 = radar profiles, Fig21 = CatBoost latency, Fig22 = latency of all
-classifiers). The tables keep the names of the CSV files written by the
+Fig20 = radar profiles, Fig21 = latency of the best model (XGBoost in the reported run), Fig22 = latency of all
+classifiers; Fig22 of the paper was redrawn from `Table_LatencyAllModels.csv` (script `redraw_Fig22.py`)
+with the corrected axis limits of the current notebook, since the run of
+9 December 2026 used a fixed y-axis that cut off the best classifiers). The tables keep the names of the CSV files written by the
 notebook; their correspondence with the paper tables is:
 
 | CSV file | Paper table |
 |---|---|
 | `Table8_cv_results.csv` | Table 9 (18 classifiers, nested CV) |
 | `Table_ModelSignificance.csv` | Table 10 |
-| `Table_GroupCV.csv`, `Table_GroupCV_folds.csv` | Table 11 (and fold-level details) |
+| `Table_GroupCV.csv` | Table 11 |
 | `Table_ClassificationReport.csv`, `Table_ConfusionMatrix.csv` | Table 12 and Figure 16 |
 | `Table_Ablation.csv` | Table 13 |
 | `Table9_feature_importance.csv` | Table 14 |
 | `Table_AUC.csv`, `Table_AveragePrecision.csv` | ROC (Figure 17) and precision-recall (Figure 18) values |
-| `Table_FreqOffset_Eta2.csv` | η² of the frequency offset (Section 5.2.3) |
-| `Table_InferenceLatency.csv`, `Table_LatencyAllModels.csv` | Sections 4.2.7 and 4.2.8 |
+| `Table_FreqOffset_Eta2.csv` | η² of the frequency offset and its sequential decomposition with the interaction term (Section 5.2.3) |
+| `Table_InferenceLatency.csv`, `Table_LatencyAllModels.csv` | Sections 4.2.7 and 4.2.8 (the first also gives the size of the trained model) |
+| `Table_MixedEffects.csv` | Linear mixed-effects models of RSSI, SNR and frequency offset with a random intercept per recording (Sections 4.1.3 and 5.2.3) |
+| `Table_SoftwareVersions.csv` | Library versions and date of the run (Section 4.2.2) |
 | `Table_ANOVA_RSSI_SNR.csv`, `Table_ClusterQuality.csv` | Sections 4.1.3 and 4.2.1 |
-| `Table_PacketsPerNode.csv`, `Table_PacketsPerDay.csv`, `Table_TemporalSpan.csv` | Sections 3.2 and 5.2.5 |
+| `Table_PacketsPerDay.csv`, `Table_TemporalSpan.csv` | Sections 3.2 and 5.2.5 |
 
-The folder [`results_ML/`](results_ML/) contains the CSV files produced by the
-run reported in the paper, and `results_ML/figures_as_in_paper/` contains the
-corresponding figures in PDF format.
+The folder [`resultats_machine_learning/`](resultats_machine_learning/) receives
+every CSV table and every figure (PDF and PNG) written by the notebook.
 
 ## Validation Protocols
 
@@ -61,9 +66,10 @@ corresponding figures in PDF format.
   hyperparameters are fitted on the 75 % training split only.
 * **Group-aware validation** (Table 11): entire nodes are held out. Groupings:
   environment + `Device_ID` (26 deployments), `Device_ID` only (16 labels), and
-  physical board (9 boards). The same nine boards were used in all four
-  environments and `Nodek` (residential) corresponds to `noeudk` in the other
-  environments, so the board is identified by the digit of the label (see
+  physical board (7 boards). Seven boards (`noeud1`-`noeud7`) were used across
+  the four environments; the residential labels `Node1`-`Node9` are positions
+  measured with boards `noeud1`-`noeud4`, so the board of a residential packet
+  depends on its condition and label (see
   [`../Dataset/Board_Mapping.csv`](../Dataset/Board_Mapping.csv)). With every
   grouping the accuracy is below the majority-class rate (30.2 %), i.e. the
   classifier recognizes the nodes of the dataset rather than a generalizable
@@ -88,9 +94,11 @@ jupyter notebook lorawan_ml_classification.ipynb
 ```
 
 `requirements.txt` lists the library versions of the environment in which the
-reported results were produced (Python 3.13.9, scikit-learn 1.7.2, statsmodels
-0.14.5, XGBoost 3.2.0, LightGBM 4.6.0, CatBoost 1.2.10, NumPy 2.4.4, pandas
-3.0.2, SciPy 1.16.3, Matplotlib 3.10.6). Other versions may work but can
+reported results were produced (run of 9 December 2026: Python 3.12.13,
+scikit-learn 1.7.2, statsmodels 0.14.5, XGBoost 3.2.0, LightGBM 4.6.0, CatBoost
+1.2.10, NumPy 2.4.4, pandas 3.0.2, SciPy 1.16.3, Matplotlib 3.10.6, SHAP 0.54.1).
+The notebook also writes these versions and the run date to
+`resultats_machine_learning/Table_SoftwareVersions.csv`. Other versions may work but can
 change numerical results slightly (particularly for XGBoost, LightGBM,
 CatBoost and t-SNE).
 
@@ -100,8 +108,8 @@ machine, dominated by the nested cross-validation of
 per-classifier latency benchmark (Step 8b).
 
 **Optional dependencies.** `xgboost`, `lightgbm`, and `catboost` are used if
-available (three of the best-performing classifiers, CatBoost being the
-reference classifier) but the notebook degrades gracefully, printing a warning
+available (three of the best-performing classifiers; the reference classifier is the
+one with the highest nested F1-macro, XGBoost in the reported run) but the notebook degrades gracefully, printing a warning
 and skipping that classifier, if any of them is not installed. `shap` (Step 5c)
 is entirely optional.
 
@@ -116,5 +124,5 @@ depend on the machine and are given for orders of magnitude only.
 
 ## Output
 
-All figures (`.pdf` and `.png`) and tables (`.csv`) are written to
-`results_ML/`, created relative to this folder.
+The figures used in the paper (`.pdf`) and the tables (`.csv`) are written to
+`resultats_machine_learning/`, created relative to this folder.

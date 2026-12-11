@@ -1,16 +1,16 @@
 # Dataset
 
-The complete raw measurement dataset (43,100 packets, four indoor
+The complete raw measurement dataset (43,101 packets, four indoor
 environments), provided in **two different granularities** (matching what
 each piece of analysis code actually needs), plus the **Node-RED
 collection pipeline** used to produce them.
 
 ```
 Dataset/
-├── Board_Mapping.csv               <- Device_ID -> physical board, per environment
+├── Board_Mapping.csv               <- (environment, condition, label) -> physical board
 ├── By_Environment_and_Condition/   <- 7 files, one per environment/condition
 ├── By_Environment_and_Node/        <- 50 files, one per physical node
-└── Node-RED_Flows/                 <- Node-RED flow(s) used for data collection
+└── Node-RED_Flows/                 <- Node-RED flows (one per environment) used for data collection
 ```
 
 ## Contents
@@ -37,24 +37,21 @@ Dataset/
   building, one distance per deployment), in
   [`../Experimental Results Analysis/`](../Experimental%20Results%20Analysis/).
 
-  **The two folders are two separate recordings of the same measurement
-  campaigns, not two views of one file.** The aggregate files were assembled
-  from a separate export (SNR rounded to 0.1 dB), whereas the per-node
-  files come from the Node-RED export of the network-server messages (full
-  numerical precision). Total packet counts per environment agree to within
-  one packet, but the two sources are not identical packet by packet: the
-  split between LOS and NLOS conditions and the extreme RSSI/SNR values differ
-  slightly. Each analysis in the paper uses one source consistently (see
-  "Used by" above), and the paper states which. Do not mix the two in a
-  single computation.
+  **The two folders hold the same packets.** Each aggregate file in
+  `By_Environment_and_Condition/` is the concatenation of its per-node files
+  (rows sorted by time, a `Source_file` column naming the per-node file of each
+  row). The aggregate files were rebuilt from the per-node Node-RED files with
+  [`scripts/build_conditions.py`](scripts/build_conditions.py), and
+  [`scripts/verify_conditions.py`](scripts/verify_conditions.py) checks that the
+  43,101 rows match field by field. An earlier version of the aggregate files,
+  assembled from a separate export, did not match the per-node files packet by
+  packet and has been replaced.
 
 - **[`Node-RED_Flows/`](Node-RED_Flows/)** contains the Node-RED flow
-  configuration(s) used to collect and format the raw data at the source —
-  the MQTT-to-CSV pipeline described in Section 3.1.3 of the paper that
-  produced the files in the two folders above. Currently includes the flow
-  used for the Underground Industrial environment; see that folder's README
-  for the full pipeline description and its current coverage of the other
-  three environments.
+  configurations (one export per environment) used to collect and format the
+  raw data at the source — the MQTT-to-CSV pipeline described in Section 3.1.3
+  of the paper that produced the files in the two folders above. See that
+  folder's README for the pipeline description and for how to read the exports.
 
 See each subfolder's own README for the full file listing, column
 descriptions, and environment-specific notes.
@@ -62,7 +59,7 @@ descriptions, and environment-specific notes.
 ## Complete Dataset and Citable Reference
 
 The dataset in this repository is the complete dataset used in the paper
-(43,100 packets) and is publicly available at this GitHub repository.
+(43,101 packets) and is publicly available at this GitHub repository.
 
 ## Collection Methodology (Summary)
 
@@ -81,11 +78,15 @@ fixed-parameter propagation characterization. See the paper's Discussion
 
 ## Physical Boards and Node Labels
 
-The same nine physical Heltec boards were used in all four environments.
-Device labels are `Node1`-`Node9` in the residential environment and
-`noeud1`-`noeud7` elsewhere, with `Nodek` corresponding to `noeudk`. The
-physical board is therefore the digit of the label; the correspondence is given
-in [`Board_Mapping.csv`](Board_Mapping.csv) (26 node deployments, 9 boards).
+Seven physical Heltec boards were used across the four environments,
+identified by their TTN device IDs `noeud1`-`noeud7` (board k = `noeudk`). In the
+residential environment the labels `Node1`-`Node9` of the aggregate files are
+measurement positions, not boards: they were measured with boards
+`noeud1`-`noeud4`, as the device IDs of the per-node files show (and as their
+frequency offsets are consistent with). The correspondence (environment,
+condition, label) -> board is given in [`Board_Mapping.csv`](Board_Mapping.csv)
+(26 deployment labels, 7 boards). Note that `Node3` is board 4 under LOS and
+board 1 under NLOS.
 Because the boards were redeployed, a `Device_ID` alone does not identify a
 position (multi-floor building: 15 deployments, 6 identifiers; underground
 industrial: 14 deployments, 7 identifiers). Environment identity is
@@ -96,11 +97,17 @@ Recording days (calendar days per environment): residential 3 (2025-07-01 to
 underground industrial 1 (07-04). Continuous operation per campaign ranged
 from about 8 to 42 hours.
 
+## Scripts
+
+- `scripts/build_conditions.py <By_Environment_and_Node> <output folder>` rebuilds the
+  seven aggregate files from the per-node files.
+- `scripts/verify_conditions.py <By_Environment_and_Node> <By_Environment_and_Condition>`
+  checks that every row of every per-node file is in the aggregate files, field by field.
+
 ## Known Limitations of the Collection
 
-* The Node-RED flow is provided for the underground industrial environment
-  only; the flows of the other three environments were not archived, and the
-  TTN application API key used by the MQTT broker is not part of the export.
+* The Node-RED flows of the four environments are provided; the TTN
+  application API key used by the MQTT broker is not part of the exports.
 * The per-campaign The Things Stack release, the ADR convergence, collision
   counts, ambient temperature and humidity were not recorded, and the antenna
   gain of the nodes is unspecified. No independent RF calibration was

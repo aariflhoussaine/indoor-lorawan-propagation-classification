@@ -58,10 +58,37 @@ select this file, then update each `file` node's output path to a location
 on your own machine before deploying — the paths saved in this export point
 to the original data-collection machine and will not exist elsewhere.
 
-## Flows for Other Environments
+## Flows for the other three environments
 
-Node-RED flow exports for the Residential, Laboratory, and Multi-floor
-building environments are not currently included in this repository. The
-underlying per-field parsing logic is identical across all four
-environments (see the `function` node code above), differing only in the
-MQTT topics subscribed to and the output file paths.
+The flows of the other three environments are archived next to the
+underground flow, exported in the same way and without credentials:
+
+| File | Environment | Pipelines (`mqtt in` -> `function` -> `file`) | Output files named in the export |
+|---|---|---|---|
+| `nodered_flow_laboratory.json` | Laboratory | 4 (`noeud1`-`noeud4`) | `Node1_NLOS.csv` ... `Node4_NLOS.csv` |
+| `nodered_flow_multifloor_building.json` | Multi-floor building | 15 (`noeud1`-`noeud15`) | `Node1_NLOS.csv` ... `Node15_NLOS.csv` |
+| `nodered_flow_residential.json` | Residential | 9 (`noeud1`-`noeud9`) | `Node1_NLOS.csv` ... `Node9_NLOS.csv` |
+| `nodered_flow_underground_industrial.json` | Underground industrial | 7 (`noeud1`-`noeud7`) | `Node1_UP_NLOS.csv` ... `Node7_LEPEUP_NLOS.csv` |
+
+**What is identical across the four flows** (checked by comparing the
+exported files): the `function` code that parses the TTN uplink message
+(identical in all four flows once whitespace is ignored), the 17-field
+semicolon-delimited output row, the append mode of the `file` nodes
+(`overwriteFile: false`), and the MQTT broker settings (server
+`eu1.cloud.thethings.network`, port 1883, protocol version 3.1.1, clean
+session, keep-alive 60 s, subscriptions with QoS 0, no TLS). Only the number of
+pipelines, the subscribed topics and the output file paths differ. Each
+pipeline reads only the first gateway entry of the message (`rx_metadata[0]`).
+
+**Reading these exports.**
+
+- The output file names in the three exports are generic (`NodeK_NLOS.csv`,
+  whatever the condition). The files of this repository were named per
+  deployment (position, floor, LOS/NLOS condition) after collection; the
+  `By_Environment_and_Node/` README of each environment lists the names.
+- An export lists the device topics that were subscribed, not which of them were
+  active in a given recording session; that information is not part of the
+  export.
+- As for the underground flow, the output paths point to the original
+  data-collection machine and must be changed before importing the flow
+  elsewhere, and the TTN application API key (broker username and password) is not part of the exports.

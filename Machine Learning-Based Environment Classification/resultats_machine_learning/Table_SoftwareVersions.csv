@@ -1,0 +1,15 @@
+Item,Version
+Run date (UTC),2026-12-09 08:38
+Python,3.12.13
+Platform,Windows-11-10.0.26200-SP0
+numpy,2.4.4
+pandas,3.0.2
+scipy,1.16.3
+sklearn,1.7.2
+xgboost,3.2.0
+lightgbm,4.6.0
+catboost,1.2.10
+matplotlib,3.10.6
+seaborn,0.13.2
+statsmodels,0.14.5
+shap,0.54.1

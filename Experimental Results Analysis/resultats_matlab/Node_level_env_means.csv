@@ -1,0 +1,5 @@
+Environment,Recordings,Mean_RSSI_dBm,Mean_SNR_dB
+Laboratory,8,-56.3,13.1
+Residential,13,-59.4,13.1
+Multi-floor,15,-99.1,4
+Underground,14,-78.9,8.8

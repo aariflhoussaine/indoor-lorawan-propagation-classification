@@ -25,7 +25,8 @@ close all;
 
 DATA_DIR = '../Dataset/By_Environment_and_Condition/';
 NODE_DIR = '../Dataset/By_Environment_and_Node/Nodes_MultiFloorBuilding/';  % panel (b) only
-OUTPUT_DIR = '.';  % where the exported CSV tables are written
+OUTPUT_DIR = 'resultats_matlab';  % all CSV tables and PDF figures are written here
+if ~exist(OUTPUT_DIR, 'dir'); mkdir(OUTPUT_DIR); end
 
 fig = figure('Color', 'w', 'Position', [100 100 1200 900]);
 tiledlayout(fig, 2, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
@@ -49,10 +50,7 @@ title('(d) Underground industrial', 'FontWeight', 'bold');
 %sgtitle('SNR - RSSI - Distance correlation across environments', 'FontWeight', 'bold');
 
 % === Export: per-panel CSVs + one combined CSV ===
-writetable(T_residential, fullfile(OUTPUT_DIR, 'correlation_3d_data_residential.csv'));
-writetable(T_multifloor,  fullfile(OUTPUT_DIR, 'correlation_3d_data_multifloor.csv'));
-writetable(T_laboratory,  fullfile(OUTPUT_DIR, 'correlation_3d_data_laboratory.csv'));
-writetable(T_underground, fullfile(OUTPUT_DIR, 'correlation_3d_data_underground.csv'));
+% (per-panel copies not saved: the combined file below holds the same points)
 
 T_all = [T_residential; T_multifloor; T_laboratory; T_underground];
 writetable(T_all, fullfile(OUTPUT_DIR, 'correlation_3d_data_all.csv'));
@@ -83,6 +81,10 @@ Spearman_table = table(envList, condList, n_pts, round(rho_rssi,2), round(rho_sn
     'VariableNames', {'Environment','Condition','n','rho_RSSI_distance','rho_SNR_distance'});
 disp(Spearman_table);
 writetable(Spearman_table, fullfile(OUTPUT_DIR, 'correlation_spearman.csv'));
+
+% === Export Figure 13 ===
+exportgraphics(fig, fullfile(OUTPUT_DIR, 'Fig13.pdf'), 'ContentType', 'vector', 'BackgroundColor', 'white');
+fprintf('Figure 13 exported: %s\n', fullfile(OUTPUT_DIR, 'Fig13.pdf'));
 
 
 % ============================================================

@@ -36,8 +36,8 @@ same physical node hardware was reused across floors during this campaign
 [`../README.md`](../README.md)): the 15 files above correspond to only 6
 distinct physical devices, not 15 distinct units.
 
-Each file contains one row per transmission attempt (17 columns, no header
-names relied upon — columns are read by position; column 9 is the
-transmission timestamp used for the PDR calculation), including undelivered
-transmissions, so that PDR can be computed as (packets received / packets
-sent).
+Each file contains one row per packet received by the gateway (17 columns, no header
+names relied upon -- columns are read by position; column 9 is the transmission
+timestamp). Undelivered transmissions are not recorded: the expected number of
+transmissions is computed from the first and last timestamps and the fixed 30-second
+interval, so that PDR = packets received / expected transmissions.

@@ -1,9 +1,17 @@
 # By Environment and Condition
 
 Seven CSV files, one per indoor environment and LOS/NLOS/scenario condition,
-covering the complete dataset of **43,100 packets** reported in the paper
+covering the complete dataset of **43,101 packets** reported in the paper
 (Table 6). Each file contains only successfully received packets, with all
-nodes for that environment/condition merged together into a single file.
+nodes for that environment/condition merged together into a single file: it is
+the concatenation of the per-node files of
+[`../By_Environment_and_Node/`](../By_Environment_and_Node/), sorted by time
+(rebuilt with [`../scripts/build_conditions.py`](../scripts/build_conditions.py)).
+Underground Scenario 1 is the session that starts at 11:30 UTC on 4 July 2025 and
+contains the LOS nodes 1-3 (`Node1-3_UP_LOS`, `Node4_LI7UP`, `Node5_BTUP`,
+`Node6_LCSE2UP`, `Node7_LI3UP`); Scenario 2 is the session that starts at 14:12
+(`Node1-4_UP_NLOS`, `Node5_LCSE1UP`, `Node6_LAIUP`, `Node7_LEPEUP`).
+`CalculPDR.m` (Experimental Results Analysis) uses the same scenario split.
 
 ## Files and Environment Mapping
 
@@ -13,14 +21,14 @@ in Table 6.
 
 | File | Environment (paper §3.2) | Condition | Packets |
 |---|---|---|---|
-| `Residential_LOS.csv` | Residential (apartment) | Line-of-sight | 3,181 |
-| `Residential_NLOS.csv` | Residential (apartment) | Non-line-of-sight | 5,819 |
+| `Residential_LOS.csv` | Residential (apartment) | Line-of-sight | 3,509 |
+| `Residential_NLOS.csv` | Residential (apartment) | Non-line-of-sight | 5,492 |
 | `Laboratory_LOS.csv` | Research Laboratory | Line-of-sight | 4,364 |
-| `Laboratory_NLOS.csv` | Research Laboratory | Non-line-of-sight | 4,236 |
+| `Laboratory_NLOS.csv` | Research Laboratory | Non-line-of-sight | 4,237 |
 | `MultiFloorBuilding_NLOS.csv` | Multi-floor building (EMSI, 5 floors) | Non-line-of-sight (only condition tested) | 12,500 |
-| `UndergroundIndustrial_Scenario1.csv` | Underground Industrial (pilot plant) | Scenario 1 | 6,685 |
-| `UndergroundIndustrial_Scenario2.csv` | Underground Industrial (pilot plant) | Scenario 2 | 6,315 |
-| **Total** | | | **43,100** |
+| `UndergroundIndustrial_Scenario1.csv` | Underground Industrial (pilot plant) | Scenario 1 | 6,712 |
+| `UndergroundIndustrial_Scenario2.csv` | Underground Industrial (pilot plant) | Scenario 2 | 6,287 |
+| **Total** | | | **43,101** |
 
 **Note on the four ML classes.** For the supervised classification pipeline
 described in Section 4.2 of the paper, files are aggregated as follows:
@@ -30,9 +38,10 @@ described in Section 4.2 of the paper, files are aggregated as follows:
 - **Multi-floor building** = `MultiFloorBuilding_NLOS.csv`
 - **Underground Industrial** = `UndergroundIndustrial_Scenario1.csv` + `UndergroundIndustrial_Scenario2.csv`
 
-**Note on device naming.** Node identifiers are inconsistently labeled across
-campaigns (`Node1`, `Node2`, ... in the Residential files vs. `noeud1`,
-`noeud2`, ... elsewhere, French for "node"). This reflects the original data
+**Note on device naming.** In the Residential files, `Device_ID` holds the
+position label `Node1`-`Node9` taken from the per-node file name (Node1-Node4 under
+LOS, Node1-Node9 under NLOS); elsewhere it holds the TTN device ID `noeud1`,
+`noeud2`, ... (French for "node"). This reflects the original data
 collection scripts and does not affect data validity; identifiers are unique
 only *within* each file, not necessarily across files (see
 [`../By_Environment_and_Node/README.md`](../By_Environment_and_Node/README.md)
@@ -41,13 +50,13 @@ group-aware validation in Section 4.2.4 of the paper).
 
 ## Column Description
 
-All files share the same 17-column structure (semicolon-delimited, `;`),
-except the two Underground Industrial files, which include one additional
-column (`Conditions_1`).
+All files share the same structure (semicolon-delimited, `;`): the 17 columns
+below plus a last column `Source_file` (per-node file of the row); the two
+Underground Industrial files also include `Conditions_1` before `Source_file`.
 
 | Column | Description | Unit / Format |
 |---|---|---|
-| `DR_Time` | Uplink reception timestamp (Unix epoch) | seconds (float) |
+| `DR_Time` | Uplink reception timestamp (Unix epoch, from the gateway time of the per-node file) | seconds (float, 6 decimals) |
 | `Device_ID` | LoRa node identifier | string |
 | `Gateway_ID` | LPS8v2 gateway EUI | hex string |
 | `FPort` | LoRaWAN application port | integer |
@@ -60,11 +69,12 @@ column (`Conditions_1`).
 | `Airtime_s` | Time-on-air of the packet | seconds (string, e.g. `"0.046336s"`) |
 | `RSSI_dBm` | Received Signal Strength Indicator, SNR-adjusted by the network server | dBm |
 | `ChannelRSSI_dBm` | Raw, uncorrected per-channel RSSI reading | dBm |
-| `SNR_dB` | Signal-to-Noise Ratio | dB |
+| `SNR_dB` | Signal-to-Noise Ratio (full precision) | dB |
 | `FrequencyOffset_Hz` | Measured carrier frequency offset | Hz |
 | `ChannelIndex` | Gateway demodulation channel index | integer (may contain `NaN`) |
 | `QoS` | Quality-of-service indicator flag | integer/binary |
 | `Conditions_1` *(Underground files only)* | LOS/NLOS condition per node | string (`"LOS"` / `"NLOS"`) |
+| `Source_file` | Per-node file of the row | path relative to `By_Environment_and_Node/` |
 
 **RSSI_dBm vs. ChannelRSSI_dBm.** These are two distinct, non-redundant
 quantities. `RSSI_dBm` is adjusted by the LoRaWAN network server according

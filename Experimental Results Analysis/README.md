@@ -53,8 +53,18 @@ This is why PDR calculation uses a separate, finer-grained data source.
 All scripts assume MATLAB's current working directory is this folder
 (`Experimental Results Analysis/`) and use relative paths (`../Dataset/...`)
 accordingly. Each script can be run independently and directly (no shared
-setup script is required); each writes its output figure(s) and a CSV of the
-exact plotted values into this same folder.
+setup script is required); each writes its output figure (PDF) and a CSV of the
+exact plotted values into the subfolder [`resultats_matlab/`](resultats_matlab/),
+created automatically on first run. Only the files used in the paper are saved:
+
+| Script | Files written to `resultats_matlab/` |
+|---|---|
+| `rssi_boxplot_by_environment.m` | `Fig10.pdf`, `rssi_boxplot_data_summary.csv` |
+| `rssi_vs_frequency.m` | `Fig11.pdf`, `rssi_vs_frequency_data.csv` |
+| `snr_histograms_by_environment.m` | `Fig12.pdf`, `snr_histogram_data.csv` |
+| `correlation_3d.m` | `Fig13.pdf`, `correlation_3d_data_all.csv`, `correlation_spearman.csv` (Spearman table) |
+| `CalculPDR.m` | `Table7_PDR_with_CI.csv` (PDR table of the paper) |
+| `pdr_session_window_and_node_tests.m` | `PDR_session_window.csv`, `PDR_session_window_summary.csv` (session-window PDR, Section 4.1), `Node_level_tests.csv`, `Node_level_env_means.csv` (tests with the per-node recording as the unit, Section 4.1) |
 
 ```matlab
 % From within MATLAB, with the current folder set to
@@ -64,6 +74,7 @@ run('rssi_vs_frequency.m')
 run('snr_histograms_by_environment.m')
 run('correlation_3d.m')   % also writes correlation_spearman.csv
 run('CalculPDR.m')   % also prints a ready-to-paste LaTeX version of Table 8
+run('pdr_session_window_and_node_tests.m')   % session-window PDR and node-level tests
 ```
 
 ## Notes on `CalculPDR.m`
@@ -77,7 +88,7 @@ run('CalculPDR.m')   % also prints a ready-to-paste LaTeX version of Table 8
   comment block at the top of the script and
   [`../Dataset/By_Environment_and_Node/Nodes_UndergroundIndustrial/README.md`](../Dataset/By_Environment_and_Node/Nodes_UndergroundIndustrial/README.md)
   for the full mapping.
-- Outputs `Table7_PDR_with_CI.csv` in this folder, matching Table 8 of the
+- Outputs `resultats_matlab/Table7_PDR_with_CI.csv`, matching Table 8 of the
   manuscript (Environment, Config, PDR %, 95% CI, Mean PDR %); the file name
   keeps the numbering of an earlier version of the manuscript.
 - **Definition.** The PDR of a node is the number of received packets divided
@@ -95,7 +106,7 @@ run('CalculPDR.m')   % also prints a ready-to-paste LaTeX version of Table 8
 - Colour encodes distance in panels (b) and (c); in panel (c) LOS and NLOS are
   distinguished by marker shape.
 - Besides the figure, it writes one CSV per panel
-  (`correlation_3d_data_*.csv`, the exact plotted points) and
+  (`correlation_3d_data_all.csv`, the exact plotted points) and
   `correlation_spearman.csv`: Spearman rank correlations of RSSI and SNR with
   distance per environment and condition, computed on those same points
   (`n` = packets with valid RSSI, SNR and distance). The table printed in the

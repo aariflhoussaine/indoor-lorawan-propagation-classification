@@ -1,0 +1,8 @@
+Analysis,Term,n_groups,Share_percent
+one-way eta^2,physical board (7),7.0,80.4
+one-way eta^2,deployment = environment + Device_ID (26),26.0,89.1
+one-way eta^2,environment (4),4.0,1.9
+sequential decomposition,physical board,,80.4
+sequential decomposition,environment given board,,5.3
+sequential decomposition,board x environment interaction,,3.7
+sequential decomposition,residual,,10.6

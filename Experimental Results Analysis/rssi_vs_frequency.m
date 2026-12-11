@@ -17,7 +17,8 @@
 % frequency channels are meaningful relative to within-channel variability.
 
 DATA_DIR = '../Dataset/By_Environment_and_Condition/';
-OUTPUT_DIR = '.';  % where the exported CSV table is written
+OUTPUT_DIR = 'resultats_matlab';  % all CSV tables and PDF figures are written here
+if ~exist(OUTPUT_DIR, 'dir'); mkdir(OUTPUT_DIR); end
 COL_FREQ = 9;   % Frequency_Hz
 COL_RSSI = 13;  % ChannelRSSI_dBm
 
@@ -108,7 +109,7 @@ names = {'Residential environment (LOS)', 'Residential environment (NLOS)',...
     'Underground industrial (Scenario 1)', 'Underground industrial (Scenario 2)' };
 
 % Plot
-figure;
+fig = figure('Color', 'w', 'Position', [100 100 1200 600]);  % same size as the figure of the paper
 b = bar(rssi_matrix', 'grouped');
 hold on;
 for k = 1:length(b)
@@ -121,7 +122,7 @@ xticks(1:num_freqs);
 xticklabels(string(freq_labels)); % Displays 867.1, 867.3, etc.
 xlabel('Frequency (\times10^6 Hz)', 'FontSize', 13);
 ylabel('Mean RSSI (dBm) \pm 1 SD', 'FontSize', 13);
-legend(names, 'Location', 'northeast');
+legend(names, 'Location', 'southoutside', 'NumColumns', 4);  % below the axes, so that no bar is hidden
 grid on;
 xtickangle(90);
 
@@ -154,4 +155,8 @@ writetable(T_long, fullfile(OUTPUT_DIR, 'rssi_vs_frequency_data.csv'));
 % frequency), matching the layout of rssi_matrix used to draw the bars.
 T_wide_mean = array2table(rssi_matrix, 'VariableNames', matlab.lang.makeValidName(string(freq_labels)+"MHz"));
 T_wide_mean = [table(names', 'VariableNames', {'Node'}), T_wide_mean];
-writetable(T_wide_mean, fullfile(OUTPUT_DIR, 'rssi_vs_frequency_data_wide_mean.csv'));
+% (wide-format copy not saved: same values as rssi_vs_frequency_data.csv)
+
+% === Export Figure 11 ===
+exportgraphics(fig, fullfile(OUTPUT_DIR, 'Fig11.pdf'), 'ContentType', 'vector', 'BackgroundColor', 'white');
+fprintf('Figure 11 exported: %s\n', fullfile(OUTPUT_DIR, 'Fig11.pdf'));

@@ -1,0 +1,8 @@
+Test,Comparison,Units,Statistic,p_value
+Kruskal-Wallis,"RSSI, four environments","Laboratory 8, Residential 13, Multi-floor 15, Underground 14",23.2,3.6657161468207e-05
+Kruskal-Wallis,"SNR, four environments","Laboratory 8, Residential 13, Multi-floor 15, Underground 14",21.1,0.000100131855509856
+One-way ANOVA,"RSSI, four environments","Laboratory 8, Residential 13, Multi-floor 15, Underground 14",21.73,6.5160903472318e-09
+One-way ANOVA,"SNR, four environments","Laboratory 8, Residential 13, Multi-floor 15, Underground 14",7.95,0.000223947836609716
+Mann-Whitney (ranksum),"SNR, Residential LOS vs NLOS","4 vs 9 recordings",27,0.93986013986014
+Mann-Whitney (ranksum),"SNR, Laboratory LOS vs NLOS","4 vs 4 recordings",20,0.685714285714286
+Mann-Whitney (ranksum),"SNR, Underground Scenario 1 vs Scenario 2","7 vs 7 recordings",50,0.804778554778555

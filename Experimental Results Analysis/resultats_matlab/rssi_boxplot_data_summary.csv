@@ -1,0 +1,8 @@
+Environment,Condition,N,Median,Q1,Q3,WhiskerLow,WhiskerHigh,NOutliers
+Residential environment,LOS,3509,-53,-61,-44,-86,-19,4
+Residential environment,NLOS,5492,-63,-70,-55,-92,-36,115
+Multi-floor building,NLOS,12500,-101,-105,-91,-120,-70,166
+Research laboratory,LOS,4364,-57,-65,-50,-78,-29,0
+Research laboratory,NLOS,4237,-59,-62,-48,-75,-37,0
+Underground industrial,Scenario 1,6712,-82,-106,-62,-119,-37,0
+Underground industrial,Scenario 2,6287,-61,-82,-56,-120,-39,0

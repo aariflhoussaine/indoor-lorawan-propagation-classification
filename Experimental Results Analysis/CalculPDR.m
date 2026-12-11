@@ -9,24 +9,24 @@ clc;
 % into the manuscript; it also prints a ready-to-paste LaTeX version.
 
 CONFIDENCE = 0.95;
+OUTPUT_DIR = 'resultats_matlab';  % all CSV tables and PDF figures are written here
+if ~exist(OUTPUT_DIR, 'dir'); mkdir(OUTPUT_DIR); end
 
 % === Underground Industrial Scenario 1 / Scenario 2 mapping ===
-% Filenames do not carry an explicit "Scenario1"/"Scenario2" label. This
-% mapping was reconstructed from the paper's description of Scenario 1
-% (all NLOS, remote/congested areas such as storage rooms, matching the
-% location-coded filenames LI7/LCSE1/LCSE2/LI3) and Scenario 2 (Node1-3
-% partly LOS, Node4-7 NLOS, matching the plain UP_LOS/UP_NLOS filenames).
-% Corrected per author confirmation (initial version had the two
-% scenarios swapped).
+% Filenames do not carry an explicit "Scenario1"/"Scenario2" label. As in the
+% paper (Section 3.2.4) and in Dataset/By_Environment_and_Condition, Scenario 1
+% is the first session (start 11:30 UTC on 4 July 2025): nodes 1-3 in LOS
+% (Node1-3_UP_LOS) and nodes 4-7 in NLOS (LI7, BT, LCSE2, LI3). Scenario 2 is the
+% following session (start 14:12 UTC), all NLOS (Node1-4_UP_NLOS, LCSE1, LAI, LEPE).
 underground_scenario_map = containers.Map( ...
-    {'Node1_UP_LOS', 'Node2_UP_LOS', 'Node3_UP_LOS', 'Node4_UP_NLOS', ...
-     'Node5_BTUP_NLOS', 'Node6_LAIUP_NLOS', 'Node7_LEPEUP_NLOS', ...
-     'Node1_UP_NLOS', 'Node2_UP_NLOS', 'Node3_UP_NLOS', 'Node4_LI7UP_NLOS', ...
-     'Node5_LCSE1UP_NLOS', 'Node6_LCSE2UP_NLOS', 'Node7_LI3UP_NLOS'}, ...
-    {'Scenario 2', 'Scenario 2', 'Scenario 2', 'Scenario 2', ...
-     'Scenario 2', 'Scenario 2', 'Scenario 2', ...
-     'Scenario 1', 'Scenario 1', 'Scenario 1', 'Scenario 1', ...
-     'Scenario 1', 'Scenario 1', 'Scenario 1'});
+    {'Node1_UP_LOS', 'Node2_UP_LOS', 'Node3_UP_LOS', 'Node4_LI7UP_NLOS', ...
+     'Node5_BTUP_NLOS', 'Node6_LCSE2UP_NLOS', 'Node7_LI3UP_NLOS', ...
+     'Node1_UP_NLOS', 'Node2_UP_NLOS', 'Node3_UP_NLOS', 'Node4_UP_NLOS', ...
+     'Node5_LCSE1UP_NLOS', 'Node6_LAIUP_NLOS', 'Node7_LEPEUP_NLOS'}, ...
+    {'Scenario 1', 'Scenario 1', 'Scenario 1', 'Scenario 1', ...
+     'Scenario 1', 'Scenario 1', 'Scenario 1', ...
+     'Scenario 2', 'Scenario 2', 'Scenario 2', 'Scenario 2', ...
+     'Scenario 2', 'Scenario 2', 'Scenario 2'});
 
 % === File lists per environment (as in the individual CalculPDR_*.m scripts) ===
 residential_files = {
@@ -133,7 +133,8 @@ end
 Table7_with_CI.Mean_PDR_percent = round(MeanPDR, 2);
 
 disp(Table7_with_CI);
-writetable(Table7_with_CI, 'Table7_PDR_with_CI.csv');
+writetable(Table7_with_CI, fullfile(OUTPUT_DIR, 'Table7_PDR_with_CI.csv'));
+
 
 % === Print a ready-to-paste LaTeX version ===
 fprintf('\n%% --- LaTeX table (paste into the manuscript) ---\n');

@@ -1,7 +1,8 @@
 % Input columns expected (see ../data/README.md for full schema):
 %   Column 14 = SNR_dB
 DATA_DIR = '../Dataset/By_Environment_and_Condition/';
-OUTPUT_DIR = '.';  % where the exported CSV table is written
+OUTPUT_DIR = 'resultats_matlab';  % all CSV tables and PDF figures are written here
+if ~exist(OUTPUT_DIR, 'dir'); mkdir(OUTPUT_DIR); end
 
 % === Step 1: Define groups ===
 groups = {
@@ -33,7 +34,7 @@ manualLegends = {
 BIN_WIDTH = 0.25;  % dB -- single source of truth, also used in titles now
 
 % === Step 4: Create the figure ===
-figure('Name','Distribution du SNR par groupe','NumberTitle','off');
+fig = figure('Name','Distribution du SNR par groupe','NumberTitle','off');
 
 % Accumulator for the exported table: one row per (bin, series) drawn.
 exportRows = table();
@@ -115,3 +116,7 @@ set(gcf, 'Position', [100, 100, 1100, 700]);
 
 % === Step 7: Export the histogram values (bin center + relative frequency per series) ===
 writetable(exportRows, fullfile(OUTPUT_DIR, 'snr_histogram_data.csv'));
+
+% === Export Figure 12 ===
+exportgraphics(fig, fullfile(OUTPUT_DIR, 'Fig12.pdf'), 'ContentType', 'vector', 'BackgroundColor', 'white');
+fprintf('Figure 12 exported: %s\n', fullfile(OUTPUT_DIR, 'Fig12.pdf'));

@@ -1,0 +1,6 @@
+Environment,Average_precision,Prevalence_test
+Industrial,0.9611,0.3016
+Laboratory,0.9265,0.1995
+Multi-floor,0.9978,0.29
+Residential,0.9548,0.2089
+Macro average,0.96,

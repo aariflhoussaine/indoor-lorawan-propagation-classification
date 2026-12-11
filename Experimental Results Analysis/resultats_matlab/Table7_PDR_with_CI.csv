@@ -1,0 +1,8 @@
+Environment,Config,PDR_percent,CI_Low,CI_High,Mean_PDR_percent
+Residential,LOS,95.74,95.04,96.35,95.72
+Residential,NLOS,95.7,95.14,96.19,95.72
+Laboratory,LOS,95.12,94.46,95.7,95.34
+Laboratory,NLOS,95.56,94.91,96.13,95.34
+Multi-floor,NLOS,84.94,84.35,85.5,84.94
+Underground,Scenario 1,80.97,80.11,81.8,77.36
+Underground,Scenario 2,73.75,72.8,74.67,77.36

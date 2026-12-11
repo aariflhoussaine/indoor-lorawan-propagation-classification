@@ -1,0 +1,19 @@
+Classifier,Family,F1_macro,Median_latency_ms,P95_latency_ms,Training_time_s
+XGBoost,Ensembles,0.8975,0.753,1.5955,345.2
+LightGBM,Ensembles,0.8958,1.2387,1.8203,75.1
+Random Forest,Ensembles,0.8954,53.4044,68.255,76.3
+Extra Trees,Ensembles,0.8949,51.5232,60.9402,17.7
+CatBoost,Ensembles,0.8947,0.4636,0.5217,221.1
+MLP,Neural Networks,0.8939,0.086,0.1049,1295.3
+Gradient Boosting,Ensembles,0.8912,0.6171,0.902,715.5
+KNN,Instance-based,0.8895,19.8955,22.0415,11.4
+Decision Tree,Trees,0.8748,0.0669,0.1251,1.1
+SVM (RBF),Kernel (SVM),0.7489,1.1073,1.346,914.6
+Nu-SVC,Kernel (SVM),0.7195,1.5398,1.953,1212.5
+SVM (Poly),Kernel (SVM),0.6524,0.3832,0.4231,505.8
+AdaBoost,Ensembles,0.5477,13.0953,14.4885,19.3
+LDA,Linear,0.4663,0.06,0.0883,0.2
+SGD Classifier,Linear,0.4507,0.0566,0.1138,1.7
+Logistic Regression,Linear,0.4506,0.0668,0.1126,36.7
+QDA,Bayesian,0.4269,0.1119,0.1506,0.2
+Gaussian NB,Bayesian,0.3907,0.1022,0.1353,0.3

@@ -1,0 +1,10 @@
+Quantity,Value
+Number of sessions,11
+Shortest session (h),4.45
+Longest session (h),11.02
+Median delay of first packet after session start (s),13.05
+90th percentile of that delay (s),25.17
+Maximum of that delay (min),6.03
+Median gap between last packet and session end (min),1.69
+Maximum of that gap (min),26.03
+Largest PDR drop of a single node (points),6.64

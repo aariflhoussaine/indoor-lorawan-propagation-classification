@@ -1,0 +1,8 @@
+Environment,Condition,n,rho_RSSI_distance,rho_SNR_distance
+Residential,LOS,3509,-0.33,-0
+Residential,NLOS,5492,-0.54,0.01
+MultiFloorBuilding,NLOS,12398,-0.07,-0.15
+Laboratory,LOS,4364,-0.4,-0.09
+Laboratory,NLOS,4237,0.01,-0.07
+UndergroundIndustrial,Scenario 1,6712,-0.83,-0.68
+UndergroundIndustrial,Scenario 2,6279,-0.71,-0.39

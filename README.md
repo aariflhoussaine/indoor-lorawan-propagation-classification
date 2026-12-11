@@ -22,7 +22,7 @@ always resolves to the latest version.
 ```
 repo_root/
 ├── Dataset/
-│   ├── By_Environment_and_Condition/   <- aggregate CSVs (43,100 packets)
+│   ├── By_Environment_and_Condition/   <- aggregate CSVs (43,101 packets)
 │   └── By_Environment_and_Node/        <- raw per-node CSVs, for PDR only
 ├── Experimental Results Analysis/      <- MATLAB scripts (Section 4.1)
 ├── Machine Learning-Based Environment Classification/  <- Python notebook (Section 4.2)
@@ -53,7 +53,7 @@ repo_root/
 
 ## Data Availability
 
-The complete dataset (43,100 packets, across the four indoor environments
+The complete dataset (43,101 packets, across the four indoor environments
 described in Section 3.2 of the paper) is publicly available in this
 repository, under [`Dataset/`](Dataset/).
 
@@ -72,10 +72,10 @@ repository, under [`Dataset/`](Dataset/).
 ## Scope and Limitations
 
 * The raw data and analysis scripts are public, but the campaigns cannot be
-  reproduced exactly: the Node-RED flow is provided for the underground
-  industrial environment only, the per-campaign The Things Stack release, the
+  reproduced exactly: the Node-RED flows of the four environments are
+  provided (without the TTN API key), but the per-campaign The Things Stack release, the
   ADR convergence, collision counts and the antenna gain were not recorded.
-* The same nine physical boards were used in all four environments (see
+* Seven physical boards were used across the four environments (see
   [`Dataset/Board_Mapping.csv`](Dataset/Board_Mapping.csv)); environment identity is
   therefore confounded with node placement and recording session.
 * The machine learning classifier recognizes the nodes of the dataset: with

@@ -1,0 +1,447 @@
+Environment,Series,BinCenter_SNR_dB,RelativeFrequency
+(a) Residential environment,LOS,8.125,0.000284981476204047
+(a) Residential environment,LOS,8.375,0.000569962952408094
+(a) Residential environment,LOS,8.625,0.00113992590481619
+(a) Residential environment,LOS,8.875,0.00085494442861214
+(a) Residential environment,LOS,9.125,0.00398974066685665
+(a) Residential environment,LOS,9.375,0.00484468509546879
+(a) Residential environment,LOS,9.625,0.012254203476774
+(a) Residential environment,LOS,9.875,0.0188087774294671
+(a) Residential environment,LOS,10.125,0.0279281846679966
+(a) Residential environment,LOS,10.375,0.0262182958107723
+(a) Residential environment,LOS,10.625,0.0208036477628954
+(a) Residential environment,LOS,10.875,0.0153889997150185
+(a) Residential environment,LOS,11.125,0.0170988885722428
+(a) Residential environment,LOS,11.375,0.030208036477629
+(a) Residential environment,LOS,11.625,0.0279281846679966
+(a) Residential environment,LOS,11.875,0.0216585921915076
+(a) Residential environment,LOS,12.125,0.00797948133371331
+(a) Residential environment,LOS,12.375,0.00113992590481619
+(a) Residential environment,LOS,12.625,0.00113992590481619
+(a) Residential environment,LOS,12.875,0.01196922200057
+(a) Residential environment,LOS,13.125,0.0350527215730978
+(a) Residential environment,LOS,13.375,0.0817896836705614
+(a) Residential environment,LOS,13.625,0.160159589626674
+(a) Residential environment,LOS,13.875,0.20490168139071
+(a) Residential environment,LOS,14.125,0.159589626674266
+(a) Residential environment,LOS,14.375,0.067255628384155
+(a) Residential environment,LOS,14.625,0.0282131661442006
+(a) Residential environment,LOS,14.875,0.00826446280991736
+(a) Residential environment,LOS,15.125,0.00142490738102023
+(a) Residential environment,LOS,15.375,0.00113992590481619
+(a) Residential environment,NLOS,8.375,0.0010924981791697
+(a) Residential environment,NLOS,8.625,0.00127458120903132
+(a) Residential environment,NLOS,8.875,0.00273124544792425
+(a) Residential environment,NLOS,9.125,0.00436999271667881
+(a) Residential environment,NLOS,9.375,0.00455207574654042
+(a) Residential environment,NLOS,9.625,0.00983248361252731
+(a) Residential environment,NLOS,9.875,0.0202112163146395
+(a) Residential environment,NLOS,10.125,0.0331391114348143
+(a) Residential environment,NLOS,10.375,0.0293153678077203
+(a) Residential environment,NLOS,10.625,0.0225782957028405
+(a) Residential environment,NLOS,10.875,0.0213037144938092
+(a) Residential environment,NLOS,11.125,0.0183903860160233
+(a) Residential environment,NLOS,11.375,0.0247632920611799
+(a) Residential environment,NLOS,11.625,0.0238528769118718
+(a) Residential environment,NLOS,11.875,0.0182083029861617
+(a) Residential environment,NLOS,12.125,0.00655498907501821
+(a) Residential environment,NLOS,12.375,0.00509832483612527
+(a) Residential environment,NLOS,12.625,0.0021849963583394
+(a) Residential environment,NLOS,12.875,0.0116533139111435
+(a) Residential environment,NLOS,13.125,0.0269482884195193
+(a) Residential environment,NLOS,13.375,0.0721048798252003
+(a) Residential environment,NLOS,13.625,0.143299344501092
+(a) Residential environment,NLOS,13.875,0.203568827385288
+(a) Residential environment,NLOS,14.125,0.167516387472688
+(a) Residential environment,NLOS,14.375,0.0839402767662054
+(a) Residential environment,NLOS,14.625,0.0291332847778587
+(a) Residential environment,NLOS,14.875,0.00873998543335761
+(a) Residential environment,NLOS,15.125,0.00273124544792425
+(a) Residential environment,NLOS,15.375,0.000728332119446468
+(a) Residential environment,NLOS,15.625,0.000182083029861617
+(b) Multi-floor building,NLOS,-11.625,8.06581706726891e-05
+(b) Multi-floor building,NLOS,-11.375,0
+(b) Multi-floor building,NLOS,-11.125,0.000161316341345378
+(b) Multi-floor building,NLOS,-10.875,0.000322632682690757
+(b) Multi-floor building,NLOS,-10.625,0.000322632682690757
+(b) Multi-floor building,NLOS,-10.375,0.000645265365381513
+(b) Multi-floor building,NLOS,-10.125,0.000725923536054202
+(b) Multi-floor building,NLOS,-9.875,0.000887239877399581
+(b) Multi-floor building,NLOS,-9.625,0.000887239877399581
+(b) Multi-floor building,NLOS,-9.375,0.00169382158412647
+(b) Multi-floor building,NLOS,-9.125,0.0029843523148895
+(b) Multi-floor building,NLOS,-8.875,0.00330698499758025
+(b) Multi-floor building,NLOS,-8.625,0.00258106146152605
+(b) Multi-floor building,NLOS,-8.375,0.00338764316825294
+(b) Multi-floor building,NLOS,-8.125,0.00467817389901597
+(b) Multi-floor building,NLOS,-7.875,0.00516212292305211
+(b) Multi-floor building,NLOS,-7.625,0.00629133731246975
+(b) Multi-floor building,NLOS,-7.375,0.00621067914179706
+(b) Multi-floor building,NLOS,-7.125,0.00645265365381513
+(b) Multi-floor building,NLOS,-6.875,0.00629133731246975
+(b) Multi-floor building,NLOS,-6.625,0.00758186804323278
+(b) Multi-floor building,NLOS,-6.375,0.00725923536054202
+(b) Multi-floor building,NLOS,-6.125,0.00830779157928698
+(b) Multi-floor building,NLOS,-5.875,0.00830779157928698
+(b) Multi-floor building,NLOS,-5.625,0.00613002097112438
+(b) Multi-floor building,NLOS,-5.375,0.00854976609130505
+(b) Multi-floor building,NLOS,-5.125,0.00854976609130505
+(b) Multi-floor building,NLOS,-4.875,0.00871108243265043
+(b) Multi-floor building,NLOS,-4.625,0.00790450072592354
+(b) Multi-floor building,NLOS,-4.375,0.0111308275528311
+(b) Multi-floor building,NLOS,-4.125,0.0116147765768672
+(b) Multi-floor building,NLOS,-3.875,0.0129053073076303
+(b) Multi-floor building,NLOS,-3.625,0.0116147765768672
+(b) Multi-floor building,NLOS,-3.375,0.0103242458461042
+(b) Multi-floor building,NLOS,-3.125,0.0118567510888853
+(b) Multi-floor building,NLOS,-2.875,0.0100822713340861
+(b) Multi-floor building,NLOS,-2.625,0.0100016131634135
+(b) Multi-floor building,NLOS,-2.375,0.0124213582835941
+(b) Multi-floor building,NLOS,-2.125,0.0102435876754315
+(b) Multi-floor building,NLOS,-1.875,0.00984029682206808
+(b) Multi-floor building,NLOS,-1.625,0.00959832231005001
+(b) Multi-floor building,NLOS,-1.375,0.0089530569446685
+(b) Multi-floor building,NLOS,-1.125,0.0089530569446685
+(b) Multi-floor building,NLOS,-0.875,0.00959832231005001
+(b) Multi-floor building,NLOS,-0.625,0.00790450072592354
+(b) Multi-floor building,NLOS,-0.375,0.0074205517018874
+(b) Multi-floor building,NLOS,-0.125,0.005968704629779
+(b) Multi-floor building,NLOS,0.125,0.00653331182448782
+(b) Multi-floor building,NLOS,0.375,0.00717857718986933
+(b) Multi-floor building,NLOS,0.625,0.00733989353121471
+(b) Multi-floor building,NLOS,0.875,0.00806581706726891
+(b) Multi-floor building,NLOS,1.125,0.00661396999516051
+(b) Multi-floor building,NLOS,1.375,0.00613002097112438
+(b) Multi-floor building,NLOS,1.625,0.00580738828843362
+(b) Multi-floor building,NLOS,1.875,0.0081464752379416
+(b) Multi-floor building,NLOS,2.125,0.00564607194708824
+(b) Multi-floor building,NLOS,2.375,0.00572673011776093
+(b) Multi-floor building,NLOS,2.625,0.00532343926439748
+(b) Multi-floor building,NLOS,2.875,0.00693660267785127
+(b) Multi-floor building,NLOS,3.125,0.0074205517018874
+(b) Multi-floor building,NLOS,3.375,0.00572673011776093
+(b) Multi-floor building,NLOS,3.625,0.00677528633650589
+(b) Multi-floor building,NLOS,3.875,0.00564607194708824
+(b) Multi-floor building,NLOS,4.125,0.00822713340861429
+(b) Multi-floor building,NLOS,4.375,0.00854976609130505
+(b) Multi-floor building,NLOS,4.625,0.00717857718986933
+(b) Multi-floor building,NLOS,4.875,0.00975963865139539
+(b) Multi-floor building,NLOS,5.125,0.0117760929182126
+(b) Multi-floor building,NLOS,5.375,0.00919503145668656
+(b) Multi-floor building,NLOS,5.625,0.0112114857235038
+(b) Multi-floor building,NLOS,5.875,0.00927568962735925
+(b) Multi-floor building,NLOS,6.125,0.0121793837715761
+(b) Multi-floor building,NLOS,6.375,0.0100822713340861
+(b) Multi-floor building,NLOS,6.625,0.0101629295047588
+(b) Multi-floor building,NLOS,6.875,0.010646878528795
+(b) Multi-floor building,NLOS,7.125,0.0120180674302307
+(b) Multi-floor building,NLOS,7.375,0.0104855621874496
+(b) Multi-floor building,NLOS,7.625,0.0104049040167769
+(b) Multi-floor building,NLOS,7.875,0.0113728020648492
+(b) Multi-floor building,NLOS,8.125,0.00959832231005001
+(b) Multi-floor building,NLOS,8.375,0.0107275366994677
+(b) Multi-floor building,NLOS,8.625,0.00846910792063236
+(b) Multi-floor building,NLOS,8.875,0.0112921438941765
+(b) Multi-floor building,NLOS,9.125,0.0112921438941765
+(b) Multi-floor building,NLOS,9.375,0.0112114857235038
+(b) Multi-floor building,NLOS,9.625,0.0120180674302307
+(b) Multi-floor building,NLOS,9.875,0.0140345216970479
+(b) Multi-floor building,NLOS,10.125,0.0175834812066462
+(b) Multi-floor building,NLOS,10.375,0.0172608485239555
+(b) Multi-floor building,NLOS,10.625,0.0176641393773189
+(b) Multi-floor building,NLOS,10.875,0.0178254557186643
+(b) Multi-floor building,NLOS,11.125,0.0226649459590256
+(b) Multi-floor building,NLOS,11.375,0.0229069204710437
+(b) Multi-floor building,NLOS,11.625,0.022584287788353
+(b) Multi-floor building,NLOS,11.875,0.0201645426681723
+(b) Multi-floor building,NLOS,12.125,0.0167768994999193
+(b) Multi-floor building,NLOS,12.375,0.0159703177931925
+(b) Multi-floor building,NLOS,12.625,0.015567026939829
+(b) Multi-floor building,NLOS,12.875,0.0181480884013551
+(b) Multi-floor building,NLOS,13.125,0.0221003387643168
+(b) Multi-floor building,NLOS,13.375,0.0224229714470076
+(b) Multi-floor building,NLOS,13.625,0.0250846910792063
+(b) Multi-floor building,NLOS,13.875,0.0192773027907727
+(b) Multi-floor building,NLOS,14.125,0.014518470721084
+(b) Multi-floor building,NLOS,14.375,0.00653331182448782
+(b) Multi-floor building,NLOS,14.625,0.00274237780287143
+(b) Multi-floor building,NLOS,14.875,0.00096789804807227
+(b) Multi-floor building,NLOS,15.125,0.000161316341345378
+(b) Multi-floor building,NLOS,15.375,8.06581706726891e-05
+(c) Research laboratory,LOS,8.625,0.00160403299725023
+(c) Research laboratory,LOS,8.875,0.00229147571035747
+(c) Research laboratory,LOS,9.125,0.00549954170485793
+(c) Research laboratory,LOS,9.375,0.00710357470210816
+(c) Research laboratory,LOS,9.625,0.0132905591200733
+(c) Research laboratory,LOS,9.875,0.021769019248396
+(c) Research laboratory,LOS,10.125,0.0270394133822181
+(c) Research laboratory,LOS,10.375,0.0192483959670028
+(c) Research laboratory,LOS,10.625,0.0169569202566453
+(c) Research laboratory,LOS,10.875,0.0183318056828598
+(c) Research laboratory,LOS,11.125,0.0213107241063245
+(c) Research laboratory,LOS,11.375,0.0286434463794684
+(c) Research laboratory,LOS,11.625,0.0252062328139322
+(c) Research laboratory,LOS,11.875,0.0219981668194317
+(c) Research laboratory,LOS,12.125,0.0116865261228231
+(c) Research laboratory,LOS,12.375,0.00412465627864345
+(c) Research laboratory,LOS,12.625,0.00343721356553621
+(c) Research laboratory,LOS,12.875,0.0109990834097159
+(c) Research laboratory,LOS,13.125,0.0254353803849679
+(c) Research laboratory,LOS,13.375,0.0772227314390467
+(c) Research laboratory,LOS,13.625,0.147571035747021
+(c) Research laboratory,LOS,13.875,0.189734188817599
+(c) Research laboratory,LOS,14.125,0.166590284142988
+(c) Research laboratory,LOS,14.375,0.0902841429880843
+(c) Research laboratory,LOS,14.625,0.0304766269477544
+(c) Research laboratory,LOS,14.875,0.0077910174152154
+(c) Research laboratory,LOS,15.125,0.0038955087076077
+(c) Research laboratory,LOS,15.375,0.000458295142071494
+(c) Research laboratory,NLOS,8.625,0.00118008024545669
+(c) Research laboratory,NLOS,8.875,0.0030682086381874
+(c) Research laboratory,NLOS,9.125,0.00377625678546141
+(c) Research laboratory,NLOS,9.375,0.00613641727637479
+(c) Research laboratory,NLOS,9.625,0.0136889308472976
+(c) Research laboratory,NLOS,9.875,0.0304460703327826
+(c) Research laboratory,NLOS,10.125,0.0448430493273543
+(c) Research laboratory,NLOS,10.375,0.0349303752655181
+(c) Research laboratory,NLOS,10.625,0.0269058295964126
+(c) Research laboratory,NLOS,10.875,0.0193533160254897
+(c) Research laboratory,NLOS,11.125,0.0155770592400283
+(c) Research laboratory,NLOS,11.375,0.0188812839273071
+(c) Research laboratory,NLOS,11.625,0.0273778616945952
+(c) Research laboratory,NLOS,11.875,0.0169931555345764
+(c) Research laboratory,NLOS,12.125,0.00873259381637951
+(c) Research laboratory,NLOS,12.375,0.00377625678546141
+(c) Research laboratory,NLOS,12.625,0.00377625678546141
+(c) Research laboratory,NLOS,12.875,0.00826056171819684
+(c) Research laboratory,NLOS,13.125,0.0259617654000472
+(c) Research laboratory,NLOS,13.375,0.0625442530092046
+(c) Research laboratory,NLOS,13.625,0.128156714656597
+(c) Research laboratory,NLOS,13.875,0.191645031862167
+(c) Research laboratory,NLOS,14.125,0.170875619542129
+(c) Research laboratory,NLOS,14.375,0.083077649280151
+(c) Research laboratory,NLOS,14.625,0.0349303752655181
+(c) Research laboratory,NLOS,14.875,0.0110927543072929
+(c) Research laboratory,NLOS,15.125,0.0030682086381874
+(c) Research laboratory,NLOS,15.375,0.000944064196365353
+(d) Underground industrial,Scenario 1,-10.875,0.000297973778307509
+(d) Underground industrial,Scenario 1,-10.625,0.000595947556615018
+(d) Underground industrial,Scenario 1,-10.375,0.000446960667461263
+(d) Underground industrial,Scenario 1,-10.125,0.000595947556615018
+(d) Underground industrial,Scenario 1,-9.875,0.00119189511323004
+(d) Underground industrial,Scenario 1,-9.625,0.00178784266984505
+(d) Underground industrial,Scenario 1,-9.375,0.00357568533969011
+(d) Underground industrial,Scenario 1,-9.125,0.00387365911799762
+(d) Underground industrial,Scenario 1,-8.875,0.00581048867699642
+(d) Underground industrial,Scenario 1,-8.625,0.00670441001191895
+(d) Underground industrial,Scenario 1,-8.375,0.00521454112038141
+(d) Underground industrial,Scenario 1,-8.125,0.00670441001191895
+(d) Underground industrial,Scenario 1,-7.875,0.00640643623361144
+(d) Underground industrial,Scenario 1,-7.625,0.00566150178784267
+(d) Underground industrial,Scenario 1,-7.375,0.00342669845053635
+(d) Underground industrial,Scenario 1,-7.125,0.00268176400476758
+(d) Underground industrial,Scenario 1,-6.875,0.00148986889153754
+(d) Underground industrial,Scenario 1,-6.625,0.00223480333730632
+(d) Underground industrial,Scenario 1,-6.375,0.000446960667461263
+(d) Underground industrial,Scenario 1,-6.125,0.000893921334922527
+(d) Underground industrial,Scenario 1,-5.875,0.000297973778307509
+(d) Underground industrial,Scenario 1,-5.625,0.000744934445768772
+(d) Underground industrial,Scenario 1,-5.375,0.00134088200238379
+(d) Underground industrial,Scenario 1,-5.125,0.00104290822407628
+(d) Underground industrial,Scenario 1,-4.875,0.00148986889153754
+(d) Underground industrial,Scenario 1,-4.625,0.00223480333730632
+(d) Underground industrial,Scenario 1,-4.375,0.00238379022646007
+(d) Underground industrial,Scenario 1,-4.125,0.00208581644815256
+(d) Underground industrial,Scenario 1,-3.875,0.00402264600715137
+(d) Underground industrial,Scenario 1,-3.625,0.00432061978545888
+(d) Underground industrial,Scenario 1,-3.375,0.00446960667461263
+(d) Underground industrial,Scenario 1,-3.125,0.0032777115613826
+(d) Underground industrial,Scenario 1,-2.875,0.00461859356376639
+(d) Underground industrial,Scenario 1,-2.625,0.00566150178784267
+(d) Underground industrial,Scenario 1,-2.375,0.00521454112038141
+(d) Underground industrial,Scenario 1,-2.125,0.00342669845053635
+(d) Underground industrial,Scenario 1,-1.875,0.00446960667461263
+(d) Underground industrial,Scenario 1,-1.625,0.00446960667461263
+(d) Underground industrial,Scenario 1,-1.375,0.0032777115613826
+(d) Underground industrial,Scenario 1,-1.125,0.00238379022646007
+(d) Underground industrial,Scenario 1,-0.875,0.0016388557806913
+(d) Underground industrial,Scenario 1,-0.625,0.00312872467222884
+(d) Underground industrial,Scenario 1,-0.375,0.00119189511323004
+(d) Underground industrial,Scenario 1,-0.125,0.00148986889153754
+(d) Underground industrial,Scenario 1,0.125,0.00119189511323004
+(d) Underground industrial,Scenario 1,0.375,0.000893921334922527
+(d) Underground industrial,Scenario 1,0.625,0.0016388557806913
+(d) Underground industrial,Scenario 1,0.875,0.000744934445768772
+(d) Underground industrial,Scenario 1,1.125,0.00104290822407628
+(d) Underground industrial,Scenario 1,1.375,0.00148986889153754
+(d) Underground industrial,Scenario 1,1.625,0.00193682955899881
+(d) Underground industrial,Scenario 1,1.875,0.00178784266984505
+(d) Underground industrial,Scenario 1,2.125,0.00148986889153754
+(d) Underground industrial,Scenario 1,2.375,0.00268176400476758
+(d) Underground industrial,Scenario 1,2.625,0.00253277711561383
+(d) Underground industrial,Scenario 1,2.875,0.00208581644815256
+(d) Underground industrial,Scenario 1,3.125,0.0032777115613826
+(d) Underground industrial,Scenario 1,3.375,0.00238379022646007
+(d) Underground industrial,Scenario 1,3.625,0.00297973778307509
+(d) Underground industrial,Scenario 1,3.875,0.00312872467222884
+(d) Underground industrial,Scenario 1,4.125,0.00342669845053635
+(d) Underground industrial,Scenario 1,4.375,0.00342669845053635
+(d) Underground industrial,Scenario 1,4.625,0.00372467222884386
+(d) Underground industrial,Scenario 1,4.875,0.00446960667461263
+(d) Underground industrial,Scenario 1,5.125,0.00506555423122765
+(d) Underground industrial,Scenario 1,5.375,0.00461859356376639
+(d) Underground industrial,Scenario 1,5.625,0.00506555423122765
+(d) Underground industrial,Scenario 1,5.875,0.00506555423122765
+(d) Underground industrial,Scenario 1,6.125,0.0065554231227652
+(d) Underground industrial,Scenario 1,6.375,0.00506555423122765
+(d) Underground industrial,Scenario 1,6.625,0.00744934445768772
+(d) Underground industrial,Scenario 1,6.875,0.00834326579261025
+(d) Underground industrial,Scenario 1,7.125,0.00849225268176401
+(d) Underground industrial,Scenario 1,7.375,0.0107270560190703
+(d) Underground industrial,Scenario 1,7.625,0.00759833134684148
+(d) Underground industrial,Scenario 1,7.875,0.00834326579261025
+(d) Underground industrial,Scenario 1,8.125,0.00715137067938021
+(d) Underground industrial,Scenario 1,8.375,0.00908820023837902
+(d) Underground industrial,Scenario 1,8.625,0.00670441001191895
+(d) Underground industrial,Scenario 1,8.875,0.00789630512514899
+(d) Underground industrial,Scenario 1,9.125,0.00715137067938021
+(d) Underground industrial,Scenario 1,9.375,0.00700238379022646
+(d) Underground industrial,Scenario 1,9.625,0.0107270560190703
+(d) Underground industrial,Scenario 1,9.875,0.0119189511323004
+(d) Underground industrial,Scenario 1,10.125,0.0132598331346841
+(d) Underground industrial,Scenario 1,10.375,0.0159415971394517
+(d) Underground industrial,Scenario 1,10.625,0.016388557806913
+(d) Underground industrial,Scenario 1,10.875,0.0180274135876043
+(d) Underground industrial,Scenario 1,11.125,0.024284862932062
+(d) Underground industrial,Scenario 1,11.375,0.026072705601907
+(d) Underground industrial,Scenario 1,11.625,0.0309892729439809
+(d) Underground industrial,Scenario 1,11.875,0.0289034564958284
+(d) Underground industrial,Scenario 1,12.125,0.0178784266984505
+(d) Underground industrial,Scenario 1,12.375,0.0159415971394517
+(d) Underground industrial,Scenario 1,12.625,0.0150476758045292
+(d) Underground industrial,Scenario 1,12.875,0.0226460071513707
+(d) Underground industrial,Scenario 1,13.125,0.041865315852205
+(d) Underground industrial,Scenario 1,13.375,0.0698748510131108
+(d) Underground industrial,Scenario 1,13.625,0.0895411203814064
+(d) Underground industrial,Scenario 1,13.875,0.109803337306317
+(d) Underground industrial,Scenario 1,14.125,0.0710667461263409
+(d) Underground industrial,Scenario 1,14.375,0.0320321811680572
+(d) Underground industrial,Scenario 1,14.625,0.00893921334922527
+(d) Underground industrial,Scenario 1,14.875,0.00312872467222884
+(d) Underground industrial,Scenario 1,15.125,0.00238379022646007
+(d) Underground industrial,Scenario 1,15.375,0.000744934445768772
+(d) Underground industrial,Scenario 1,15.625,0.000148986889153754
+(d) Underground industrial,Scenario 2,-12.875,0.000477783086478739
+(d) Underground industrial,Scenario 2,-12.625,0.000955566172957477
+(d) Underground industrial,Scenario 2,-12.375,0.00111482720178372
+(d) Underground industrial,Scenario 2,-12.125,0.00159261028826246
+(d) Underground industrial,Scenario 2,-11.875,0.00143334925943622
+(d) Underground industrial,Scenario 2,-11.625,0.00127408823060997
+(d) Underground industrial,Scenario 2,-11.375,0.00175187131708871
+(d) Underground industrial,Scenario 2,-11.125,0.000955566172957477
+(d) Underground industrial,Scenario 2,-10.875,0.000318522057652492
+(d) Underground industrial,Scenario 2,-10.625,0
+(d) Underground industrial,Scenario 2,-10.375,0.000477783086478739
+(d) Underground industrial,Scenario 2,-10.125,0.000477783086478739
+(d) Underground industrial,Scenario 2,-9.875,0.000159261028826246
+(d) Underground industrial,Scenario 2,-9.625,0.00143334925943622
+(d) Underground industrial,Scenario 2,-9.375,0.000159261028826246
+(d) Underground industrial,Scenario 2,-9.125,0.00111482720178372
+(d) Underground industrial,Scenario 2,-8.875,0.000796305144131231
+(d) Underground industrial,Scenario 2,-8.625,0.000318522057652492
+(d) Underground industrial,Scenario 2,-8.375,0.000637044115304985
+(d) Underground industrial,Scenario 2,-8.125,0.00111482720178372
+(d) Underground industrial,Scenario 2,-7.875,0.000955566172957477
+(d) Underground industrial,Scenario 2,-7.625,0.00254817646121994
+(d) Underground industrial,Scenario 2,-7.375,0.00127408823060997
+(d) Underground industrial,Scenario 2,-7.125,0.000796305144131231
+(d) Underground industrial,Scenario 2,-6.875,0.000318522057652492
+(d) Underground industrial,Scenario 2,-6.625,0.000159261028826246
+(d) Underground industrial,Scenario 2,-6.375,0.000318522057652492
+(d) Underground industrial,Scenario 2,-6.125,0.000159261028826246
+(d) Underground industrial,Scenario 2,-5.875,0.000318522057652492
+(d) Underground industrial,Scenario 2,-5.625,0
+(d) Underground industrial,Scenario 2,-5.375,0
+(d) Underground industrial,Scenario 2,-5.125,0
+(d) Underground industrial,Scenario 2,-4.875,0
+(d) Underground industrial,Scenario 2,-4.625,0.000159261028826246
+(d) Underground industrial,Scenario 2,-4.375,0.000318522057652492
+(d) Underground industrial,Scenario 2,-4.125,0
+(d) Underground industrial,Scenario 2,-3.875,0.000318522057652492
+(d) Underground industrial,Scenario 2,-3.625,0.000318522057652492
+(d) Underground industrial,Scenario 2,-3.375,0
+(d) Underground industrial,Scenario 2,-3.125,0.000477783086478739
+(d) Underground industrial,Scenario 2,-2.875,0.000318522057652492
+(d) Underground industrial,Scenario 2,-2.625,0.00127408823060997
+(d) Underground industrial,Scenario 2,-2.375,0.00143334925943622
+(d) Underground industrial,Scenario 2,-2.125,0.00127408823060997
+(d) Underground industrial,Scenario 2,-1.875,0.0020703933747412
+(d) Underground industrial,Scenario 2,-1.625,0.00143334925943622
+(d) Underground industrial,Scenario 2,-1.375,0.00159261028826246
+(d) Underground industrial,Scenario 2,-1.125,0.00111482720178372
+(d) Underground industrial,Scenario 2,-0.875,0.000955566172957477
+(d) Underground industrial,Scenario 2,-0.625,0.000477783086478739
+(d) Underground industrial,Scenario 2,-0.375,0.00127408823060997
+(d) Underground industrial,Scenario 2,-0.125,0.00127408823060997
+(d) Underground industrial,Scenario 2,0.125,0.00191113234591495
+(d) Underground industrial,Scenario 2,0.375,0.00238891543239369
+(d) Underground industrial,Scenario 2,0.625,0.00270743749004619
+(d) Underground industrial,Scenario 2,0.875,0.00382226469182991
+(d) Underground industrial,Scenario 2,1.125,0.00222965440356745
+(d) Underground industrial,Scenario 2,1.375,0.00286669851887243
+(d) Underground industrial,Scenario 2,1.625,0.00318522057652492
+(d) Underground industrial,Scenario 2,1.875,0.00541487498009237
+(d) Underground industrial,Scenario 2,2.125,0.00557413600891862
+(d) Underground industrial,Scenario 2,2.375,0.00509635292243988
+(d) Underground industrial,Scenario 2,2.625,0.00350374263417742
+(d) Underground industrial,Scenario 2,2.875,0.00461856983596114
+(d) Underground industrial,Scenario 2,3.125,0.00509635292243988
+(d) Underground industrial,Scenario 2,3.375,0.00557413600891862
+(d) Underground industrial,Scenario 2,3.625,0.00525561395126613
+(d) Underground industrial,Scenario 2,3.875,0.00637044115304985
+(d) Underground industrial,Scenario 2,4.125,0.00637044115304985
+(d) Underground industrial,Scenario 2,4.375,0.00366300366300366
+(d) Underground industrial,Scenario 2,4.625,0.00477783086478739
+(d) Underground industrial,Scenario 2,4.875,0.00286669851887243
+(d) Underground industrial,Scenario 2,5.125,0.00366300366300366
+(d) Underground industrial,Scenario 2,5.375,0.00366300366300366
+(d) Underground industrial,Scenario 2,5.625,0.00302595954769868
+(d) Underground industrial,Scenario 2,5.875,0.00382226469182991
+(d) Underground industrial,Scenario 2,6.125,0.00637044115304985
+(d) Underground industrial,Scenario 2,6.375,0.00477783086478739
+(d) Underground industrial,Scenario 2,6.625,0.00430004777830865
+(d) Underground industrial,Scenario 2,6.875,0.00430004777830865
+(d) Underground industrial,Scenario 2,7.125,0.00493709189361363
+(d) Underground industrial,Scenario 2,7.375,0.00477783086478739
+(d) Underground industrial,Scenario 2,7.625,0.00541487498009237
+(d) Underground industrial,Scenario 2,7.875,0.00334448160535117
+(d) Underground industrial,Scenario 2,8.125,0.00382226469182991
+(d) Underground industrial,Scenario 2,8.375,0.00254817646121994
+(d) Underground industrial,Scenario 2,8.625,0.0041407867494824
+(d) Underground industrial,Scenario 2,8.875,0.00350374263417742
+(d) Underground industrial,Scenario 2,9.125,0.00477783086478739
+(d) Underground industrial,Scenario 2,9.375,0.00445930880713489
+(d) Underground industrial,Scenario 2,9.625,0.00525561395126613
+(d) Underground industrial,Scenario 2,9.875,0.0143334925943622
+(d) Underground industrial,Scenario 2,10.125,0.0224558050645007
+(d) Underground industrial,Scenario 2,10.375,0.020703933747412
+(d) Underground industrial,Scenario 2,10.625,0.0162446249402771
+(d) Underground industrial,Scenario 2,10.875,0.0167224080267559
+(d) Underground industrial,Scenario 2,11.125,0.0165631469979296
+(d) Underground industrial,Scenario 2,11.375,0.0160853639114509
+(d) Underground industrial,Scenario 2,11.625,0.0175187131708871
+(d) Underground industrial,Scenario 2,11.875,0.0133779264214047
+(d) Underground industrial,Scenario 2,12.125,0.0062111801242236
+(d) Underground industrial,Scenario 2,12.375,0.00143334925943622
+(d) Underground industrial,Scenario 2,12.625,0.000955566172957477
+(d) Underground industrial,Scenario 2,12.875,0.00668896321070234
+(d) Underground industrial,Scenario 2,13.125,0.0251632425545469
+(d) Underground industrial,Scenario 2,13.375,0.0587673196368849
+(d) Underground industrial,Scenario 2,13.625,0.111482720178372
+(d) Underground industrial,Scenario 2,13.875,0.160694378085682
+(d) Underground industrial,Scenario 2,14.125,0.136486701704093
+(d) Underground industrial,Scenario 2,14.375,0.0766045548654244
+(d) Underground industrial,Scenario 2,14.625,0.0391782130912566
+(d) Underground industrial,Scenario 2,14.875,0.0148112756808409
+(d) Underground industrial,Scenario 2,15.125,0.00366300366300366
+(d) Underground industrial,Scenario 2,15.375,0.000159261028826246

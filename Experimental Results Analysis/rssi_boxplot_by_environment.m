@@ -7,7 +7,8 @@ clc; clear; close all;
 
 % === Configuration ===
 DATA_DIR   = '../Dataset/By_Environment_and_Condition/';
-OUTPUT_DIR = '.';
+OUTPUT_DIR = 'resultats_matlab';  % all CSV tables and PDF figures are written here
+if ~exist(OUTPUT_DIR, 'dir'); mkdir(OUTPUT_DIR); end
 
 % === Step 1: Read the CSV files ===
 files = { ...
@@ -118,7 +119,7 @@ for k = 1:7
 end
 T_raw = table(rssi_all, site, sous_groupe, ...
     'VariableNames', {'RSSI_dBm','Environment','Condition'});
-writetable(T_raw, fullfile(OUTPUT_DIR,'rssi_boxplot_data_raw.csv'));
+% (raw per-packet values not saved: not used in the paper)
 
 Environment = strings(7,1); Condition = strings(7,1);
 N = n_k; Median = zeros(7,1); Q1 = zeros(7,1); Q3 = zeros(7,1);
@@ -137,6 +138,5 @@ T_summary = table(Environment,Condition,N,Median,Q1,Q3,WhiskerLow,WhiskerHigh,NO
 writetable(T_summary, fullfile(OUTPUT_DIR,'rssi_boxplot_data_summary.csv'));
 
 % === Step 10: Export (page fitted to the figure) ===
-exportgraphics(fig, 'Fig10.pdf', 'ContentType','vector', 'BackgroundColor','white');
-exportgraphics(fig, 'Fig10.eps', 'ContentType','vector', 'BackgroundColor','white');
-fprintf('Figure 10 exported: Fig10.pdf / Fig10.eps\n');
+exportgraphics(fig, fullfile(OUTPUT_DIR,'Fig10.pdf'), 'ContentType','vector', 'BackgroundColor','white');
+fprintf('Figure 10 exported: %s\n', fullfile(OUTPUT_DIR,'Fig10.pdf'));

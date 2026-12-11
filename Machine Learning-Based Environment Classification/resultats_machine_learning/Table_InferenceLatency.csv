@@ -1,0 +1,2 @@
+Mean_ms,Median_ms,P95_ms,P99_ms,Min_ms,Max_ms,Batch100_mean_ms,Batch100_per_packet_ms,N_runs,Model_size_pickle_kB,Model_size_native_kB
+1.3065,1.0754,2.6129,3.8004,0.7826,12.7532,4.0605,0.040605,20000,8179.3,8173.5

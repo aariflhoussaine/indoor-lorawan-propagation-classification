@@ -1,0 +1,6 @@
+Comparison,Mean_F1_diff,p_value,Significant_at_0.05
+XGBoost vs. LightGBM,0.0017,0.1029,False
+XGBoost vs. Random Forest,0.0021,0.0778,False
+XGBoost vs. Extra Trees,0.0026,0.0285,True
+XGBoost vs. CatBoost,0.0027,0.118,False
+XGBoost vs. MLP,0.0035,0.1766,False
