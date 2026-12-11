@@ -3,6 +3,7 @@ message: "If you use this dataset or code, please cite it as below."
 title: "Indoor LoRaWAN multi-environment dataset and analysis code"
 type: dataset
 version: v2.3
+doi: 10.5281/zenodo.25088384
 license: CC-BY-4.0
 authors:
   - family-names: Aarif
